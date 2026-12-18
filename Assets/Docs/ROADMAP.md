@@ -1,8 +1,8 @@
 # Shizuku 开发路线图
 
-**当前发布版本**：v0.10.0
+**当前发布版本**：v0.10.1
 
-**最后更新**：2026-09-27
+**最后更新**：2026-12-18
 
 本文档只记录当前能力边界、近期工作和发布门槛。历史版本的具体改动以根目录和 UPM 包内的 `CHANGELOG.md` 为准。
 
@@ -80,6 +80,13 @@ Shizuku 是面向 Unity Gameplay 编程的可视化 Graph / Blueprint 框架：
 - [x] Codex、Claude Code、Cursor 检测和项目级配置
 - [x] 未知 Agent 的通用 stdio 配置
 - [x] 发布包排除 MCP Server 的 `bin` / `obj` 生成物
+
+### v0.10.1 发布验证
+
+- [x] 未定义 `UNITY_EDITOR` 时，v0.10.0 的四个调试脚本均复现 CS1022，修复后编译通过
+- [x] Unity 6000.2.14f1 独立工程使用 v0.10.1 构建 Windows x64 Player，构建错误为 0
+- [x] Unity EditMode 128 / 128，Shizuku PlayMode 8 / 8
+- [x] UPM 包 `npm pack --dry-run`，不携带 Server 构建产物
 
 ### v0.10.0 发布验证
 

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.10.1] - 2026-12-18
+
+### Fixed
+
+- Fixed CS1022 in Player builds by enclosing the entire namespace of each editor-only graph debugger file in `#if UNITY_EDITOR`.
+
 ## [0.10.0] - 2026-09-27
 
 ### Added

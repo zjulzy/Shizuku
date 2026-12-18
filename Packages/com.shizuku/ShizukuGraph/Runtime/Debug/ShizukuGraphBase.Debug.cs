@@ -67,7 +67,5 @@ namespace Shizuku.Graph
             }
         }
     }
-    #endif
-
-
 }
+#endif

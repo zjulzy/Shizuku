@@ -32,7 +32,5 @@ namespace Shizuku.Graph
             return ExecuteResult.Continue;
         }
     }
-    #endif
-
-
 }
+#endif

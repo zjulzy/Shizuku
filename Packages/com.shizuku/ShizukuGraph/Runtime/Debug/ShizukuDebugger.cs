@@ -274,6 +274,5 @@ namespace Shizuku.Graph
                 Object.DestroyImmediate(graphClone);
         }
     }
-    #endif
-
 }
+#endif
